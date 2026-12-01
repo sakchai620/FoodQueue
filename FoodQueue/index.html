@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodQueue | ระบบสั่งอาหาร</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🍜 FoodQueue</div>
+
+        <nav>
+            <a href="#">หน้าแรก</a>
+            <a href="#restaurants">ร้านอาหาร</a>
+            <a href="#recommend">เมนูแนะนำ</a>
+        </nav>
+
+        <button class="login-btn" onclick="showLogin()">
+            เข้าสู่ระบบ
+        </button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="tag">FOOD ORDERING PLATFORM</p>
+
+            <h1>
+                หิวเมื่อไหร่<br>
+                ก็สั่งอาหารได้ง่าย ๆ
+            </h1>
+
+            <p class="hero-description">
+                เลือกร้านอาหารที่คุณชื่นชอบ
+                สั่งอาหารออนไลน์ และติดตามคิวได้ในที่เดียว
+            </p>
+
+            <a href="#restaurants" class="main-btn">
+                เลือกร้านอาหาร
+            </a>
+        </div>
+
+        <div class="hero-image">
+            🍛
+        </div>
+    </section>
+
+    <section class="section" id="recommend">
+        <div class="section-heading">
+            <div>
+                <p class="tag">TODAY'S SPECIAL</p>
+                <h2>เมนูแนะนำวันนี้</h2>
+            </div>
+        </div>
+
+        <div class="food-grid">
+            <div class="food-card">
+                <div class="food-image">🍳</div>
+                <h3>ข้าวกะเพราหมูสับ</h3>
+                <p>เมนูยอดนิยมประจำวัน</p>
+                <strong>60 บาท</strong>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🍚</div>
+                <h3>ข้าวผัดหมู</h3>
+                <p>หอม อร่อย ทานง่าย</p>
+                <strong>55 บาท</strong>
+            </div>
+
+            <div class="food-card">
+                <div class="food-image">🍗</div>
+                <h3>ข้าวไก่ทอด</h3>
+                <p>กรอบอร่อยเต็มคำ</p>
+                <strong>60 บาท</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="section restaurant-section" id="restaurants">
+        <p class="tag">OUR RESTAURANTS</p>
+        <h2>เลือกร้านอาหาร</h2>
+
+        <div class="restaurant-card">
+            <div class="restaurant-icon">🏪</div>
+            <div>
+                <h3>ร้านอาหารตามสั่งตัวอย่าง</h3>
+                <p>อาหารจานเดียว · เปิดให้บริการ</p>
+            </div>
+            <span class="open-status">เปิดร้าน</span>
+        </div>
+    </section>
+
+    <footer>
+        <h3>🍜 FoodQueue</h3>
+        <p>ระบบสั่งอาหารและจัดการคิวร้านค้า</p>
+        <p>© 2026 FoodQueue</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

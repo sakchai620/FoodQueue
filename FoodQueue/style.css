@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #fffaf5;
+    color: #292929;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background: white;
+    box-shadow: 0 2px 12px #0000000a;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ef7536;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 15px;
+}
+
+.login-btn {
+    background: #ef7536;
+    color: white;
+    border: none;
+    padding: 11px 24px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.hero {
+    margin: 35px 8%;
+    padding: 65px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #fff0df, #ffe0c5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.tag {
+    color: #e87535;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #ef7536;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+}
+
+.hero-image {
+    font-size: 150px;
+}
+
+.section {
+    padding: 55px 8%;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 5px 20px #0000000a;
+}
+
+.food-image {
+    background: #fff0df;
+    border-radius: 12px;
+    text-align: center;
+    padding: 30px;
+    font-size: 65px;
+    margin-bottom: 18px;
+}
+
+.food-card h3 {
+    margin-bottom: 9px;
+}
+
+.food-card p {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.food-card strong {
+    color: #ef7536;
+}
+
+.restaurant-section {
+    background: #fff3e9;
+}
+
+.restaurant-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+}
+
+.restaurant-icon {
+    font-size: 45px;
+}
+
+.restaurant-card p {
+    color: #888;
+    margin-top: 8px;
+}
+
+.open-status {
+    margin-left: auto;
+    color: #249b5a;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #292929;
+    color: white;
+    line-height: 2;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .hero {
+        margin: 20px 4%;
+        padding: 30px 22px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-image {
+        font-size: 65px;
+    }
+
+    .section {
+        padding: 35px 5%;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .restaurant-card {
+        flex-wrap: wrap;
+    }
+}
